@@ -32,7 +32,7 @@
 
 - 🔍 Buscando **primeira oportunidade profissional** como Front-End Dev.  
 - 📦 Desenvolver **1 projeto open-source** até o final do mês.  
-- 🎯 Dominar **Next.js 15** e **TypeScript**.  
+- 🎯 Dominar **React.js** e **TypeScript**.  
 
 ---
 

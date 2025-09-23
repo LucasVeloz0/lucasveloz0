@@ -30,9 +30,7 @@
 
 ## 📌 **Objetivos Atuais**
 
-- 🔍 Buscando **primeira oportunidade profissional** como Front-End Dev.  
-- 📦 Desenvolver **1 projeto open-source** até o final do mês.  
-- 🎯 Dominar **React.js** e **TypeScript**.  
+- 🔍 Buscando **primeira oportunidade profissional** como Front-End Dev.
 
 ---
 

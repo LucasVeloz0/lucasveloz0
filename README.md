@@ -1,4 +1,4 @@
-# 👋 Lucas Velozo | QA & Desenvolvedor (JavaScript/React, Unity)
+# 👋 Lucas Velozo | QA com automação assistida por IA
 
 **QA com automação assistida por IA, com foco em qualidade de software, JavaScript/React e desenvolvimento de jogos.**  
 *"Transformando linhas de código em soluções eficientes."*
@@ -44,7 +44,8 @@
 ## 📌 **Objetivos Atuais**
 
 - 🎮 Desenvolvendo o **Akalantos of Grimwell**, um MMORPG 3D, em equipe (Unity + .NET), com playtest aberto.
-- 🔍 Buscando oportunidade como **QA / Analista de Testes** ou **Desenvolvedor Front-End**.
+- 🧪 Atuando em **QA**, estruturando a área de qualidade e automatizando testes com apoio de IA.
+- 📚 Concluindo ADS e estudando TypeScript e Node.js.
 
 ---
 
@@ -53,7 +54,7 @@
 💼 **[LinkedIn](https://www.linkedin.com/in/lucas-veloz0)**  
 📧 **lucas.geliet@gmail.com**  
 
-> *"Disponível para freelances, colaborações e oportunidades júnior/estágio em QA e desenvolvimento."*  
+> *"Aberto a trocar ideia sobre QA, automação de testes com IA e desenvolvimento de jogos."*  
 
 ---
 

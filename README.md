@@ -18,6 +18,9 @@
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Maestro](https://img.shields.io/badge/Maestro-6C47FF?style=for-the-badge)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
@@ -26,6 +29,7 @@
 - **Frameworks**: React, Next.js  
 - **Ferramentas**: Git, GitHub, Vercel  
 - **Games & Back-End**: Unity 6, C#, .NET, PostgreSQL, multiplayer com servidor autoritativo  
+- **Automação de testes**: Playwright (web), Maestro (mobile), Postman (API), com apoio de IA  
 - **Qualidade**: testes manuais e exploratórios, planejamento de testes, relato de bugs, playtest  
 - **Estudando**: TypeScript, Node.js  
 

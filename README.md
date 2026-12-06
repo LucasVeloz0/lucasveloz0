@@ -41,7 +41,7 @@
 | Projeto | Descrição | Tecnologias | Deploy |
 |---------|-----------|-------------|--------|
 | **[Commit.dev.br](https://commit.dev.br)** | Portfólio profissional com projetos | Next.js, Tailwind | Vercel |
-| **[Akalantos of Grimwell](https://project-games505.github.io/)** | MMORPG 3D: RPG online de ação em visão isométrica para PC e Android: servidor autoritativo, mundo aberto em biomas, cinco classes, dois reinos rivais, economia por cidade e contas online. | Unity 6, C#, FishNet, ASP.NET (.NET 10), PostgreSQL, React | Em playtest ([site](https://project-games505.github.io/)) |
+| **[Akalantos of Grimwell](https://project-games505.github.io/)** | MMORPG 3D: RPG online de ação em visão isométrica para PC e Android: servidor autoritativo, mundo aberto em biomas, cinco classes, dois reinos rivais, economia por cidade e contas online. Projeto feito em equipe, de ponta a ponta: cliente e servidor de jogo, backend de contas, infraestrutura e deploy, site, UI/UX, balanceamento e testes automatizados. | Unity 6, C#, FishNet, ASP.NET (.NET 10), PostgreSQL, React | Em playtest ([site](https://project-games505.github.io/)) |
 | **[Cardápio Digital](https://github.com/LucasVeloz0/food-nextjs)** | Sistema de cardápio digital com autenticação via Google e MongoDB | Next.js, React, MongoDB, NextAuth, Bcrypt | Em desenvolvimento |
 
 ---

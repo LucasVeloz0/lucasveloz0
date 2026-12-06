@@ -8,6 +8,7 @@ QA com foco em automação de testes, qualidade de software, JavaScript/React e 
 
 - **Análise e Desenvolvimento de Sistemas (ADS)** — em fase final
 - **ISTQB CTFL** (Certified Tester Foundation Level)
+- **Oracle Cloud Infrastructure (OCI) 2025 Certified AI Foundations Associate**
 
 ---
 

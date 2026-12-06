@@ -30,6 +30,7 @@
 - **Ferramentas**: Git, GitHub, Vercel  
 - **Games & Back-End**: Unity 6, C#, .NET, PostgreSQL, multiplayer com servidor autoritativo  
 - **Automação de testes**: Playwright (web), Maestro (mobile), Postman (API)  
+- **IA no fluxo de trabalho**: orquestração de agentes (Claude Code, Antigravity), especificação e revisão dos testes e do código gerados, controle de custo e de contexto, handoff entre agentes  
 - **Qualidade**: testes manuais e exploratórios, planejamento de testes, relato de bugs, playtest  
 - **Estudando**: TypeScript, Node.js  
 
@@ -40,7 +41,7 @@
 | Projeto | Descrição | Tecnologias | Deploy |
 |---------|-----------|-------------|--------|
 | **[Commit.dev.br](https://commit.dev.br)** | Portfólio profissional com projetos | Next.js, Tailwind | Vercel |
-| **[Akalantos of Grimwell](https://project-games505.github.io/)** | MMORPG 3D: RPG online de ação em visão isométrica para PC e Android: servidor autoritativo, mundo aberto em biomas, cinco classes, dois reinos rivais, economia por cidade e contas online. Atuo em QA, balanceamento e UI/UX, em equipe | Unity 6, C#, FishNet, ASP.NET (.NET 10), PostgreSQL, React | Em playtest ([site](https://project-games505.github.io/)) |
+| **[Akalantos of Grimwell](https://project-games505.github.io/)** | MMORPG 3D: RPG online de ação em visão isométrica para PC e Android: servidor autoritativo, mundo aberto em biomas, cinco classes, dois reinos rivais, economia por cidade e contas online. Atuo em QA, balanceamento e UI/UX, em equipe, com o desenvolvimento conduzido por agentes de IA sob revisão e testes automatizados | Unity 6, C#, FishNet, ASP.NET (.NET 10), PostgreSQL, React | Em playtest ([site](https://project-games505.github.io/)) |
 | **[Cardápio Digital](https://github.com/LucasVeloz0/food-nextjs)** | Sistema de cardápio digital com autenticação via Google e MongoDB | Next.js, React, MongoDB, NextAuth, Bcrypt | Em desenvolvimento |
 
 ---

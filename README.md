@@ -1,6 +1,6 @@
 # 👋 Lucas Velozo | QA & Desenvolvedor (JavaScript/React, Unity)
 
-**Graduando em Análise e Desenvolvimento de Sistemas (concluindo), certificado ISTQB CTFL, com foco em qualidade de software, JavaScript/React e desenvolvimento de jogos.**  
+**QA com automação assistida por IA, com foco em qualidade de software, JavaScript/React e desenvolvimento de jogos.**  
 *"Transformando linhas de código em soluções eficientes."*
 
 ---
@@ -36,14 +36,14 @@
 | Projeto | Descrição | Tecnologias | Deploy |
 |---------|-----------|-------------|--------|
 | **[Commit.dev.br](https://commit.dev.br)** | Portfólio profissional com projetos | Next.js, Tailwind | Vercel |
-| **[MMORPG 3D](https://project-games505.github.io/)** | RPG online de ação em visão isométrica para PC e Android: servidor autoritativo, mundo aberto em biomas, cinco classes, dois reinos rivais, economia por cidade e contas online. Atuo em QA, balanceamento e UI/UX, em equipe | Unity 6, C#, FishNet, ASP.NET (.NET 10), PostgreSQL, React | Em playtest ([site](https://project-games505.github.io/)) |
+| **[Akalantos of Grimwell](https://project-games505.github.io/)** | MMORPG 3D: RPG online de ação em visão isométrica para PC e Android: servidor autoritativo, mundo aberto em biomas, cinco classes, dois reinos rivais, economia por cidade e contas online. Atuo em QA, balanceamento e UI/UX, em equipe | Unity 6, C#, FishNet, ASP.NET (.NET 10), PostgreSQL, React | Em playtest ([site](https://project-games505.github.io/)) |
 | **[Cardápio Digital](https://github.com/LucasVeloz0/food-nextjs)** | Sistema de cardápio digital com autenticação via Google e MongoDB | Next.js, React, MongoDB, NextAuth, Bcrypt | Em desenvolvimento |
 
 ---
 
 ## 📌 **Objetivos Atuais**
 
-- 🎮 Desenvolvendo um **MMORPG 3D** em equipe (Unity + .NET), com playtest aberto.
+- 🎮 Desenvolvendo o **Akalantos of Grimwell**, um MMORPG 3D, em equipe (Unity + .NET), com playtest aberto.
 - 🔍 Buscando oportunidade como **QA / Analista de Testes** ou **Desenvolvedor Front-End**.
 
 ---

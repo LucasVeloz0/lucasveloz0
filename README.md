@@ -1,7 +1,14 @@
-# 👋 Lucas Velozo | Front-End Developer (JavaScript/React)
+# 👋 Lucas Velozo | QA & Desenvolvedor (JavaScript/React, Unity)
 
-**Desenvolvedor Front-End focado em JavaScript e React, em transição de carreira para a tecnologia.**  
+**Graduando em Análise e Desenvolvimento de Sistemas (concluindo), certificado ISTQB CTFL, com foco em qualidade de software, JavaScript/React e desenvolvimento de jogos.**  
 *"Transformando linhas de código em soluções eficientes."*
+
+---
+
+## 🎓 **Formação & Certificações**
+
+- **Análise e Desenvolvimento de Sistemas (ADS)** — em fase final do curso  
+- **ISTQB CTFL** (Certified Tester Foundation Level)  
 
 ---
 
@@ -19,6 +26,7 @@
 - **Frameworks**: React, Next.js  
 - **Ferramentas**: Git, GitHub, Vercel  
 - **Games & Back-End**: Unity 6, C#, .NET, PostgreSQL, multiplayer com servidor autoritativo  
+- **Qualidade**: testes manuais e exploratórios, planejamento de testes, relato de bugs, playtest  
 - **Estudando**: TypeScript, Node.js  
 
 ---
@@ -28,7 +36,7 @@
 | Projeto | Descrição | Tecnologias | Deploy |
 |---------|-----------|-------------|--------|
 | **[Commit.dev.br](https://commit.dev.br)** | Portfólio profissional com projetos | Next.js, Tailwind | Vercel |
-| **[MMORPG 3D](https://project-games505.github.io/)** | RPG online de ação em visão isométrica para PC e Android: servidor autoritativo, mundo aberto em biomas, cinco classes, dois reinos rivais, economia por cidade e contas online. Faço QA, balanceamento e UI/UX em equipe | Unity 6, C#, FishNet, ASP.NET (.NET 10), PostgreSQL, React | Em playtest ([site](https://project-games505.github.io/)) |
+| **[MMORPG 3D](https://project-games505.github.io/)** | RPG online de ação em visão isométrica para PC e Android: servidor autoritativo, mundo aberto em biomas, cinco classes, dois reinos rivais, economia por cidade e contas online. Atuo em QA, balanceamento e UI/UX, em equipe | Unity 6, C#, FishNet, ASP.NET (.NET 10), PostgreSQL, React | Em playtest ([site](https://project-games505.github.io/)) |
 | **[Cardápio Digital](https://github.com/LucasVeloz0/food-nextjs)** | Sistema de cardápio digital com autenticação via Google e MongoDB | Next.js, React, MongoDB, NextAuth, Bcrypt | Em desenvolvimento |
 
 ---
@@ -36,7 +44,7 @@
 ## 📌 **Objetivos Atuais**
 
 - 🎮 Desenvolvendo um **MMORPG 3D** em equipe (Unity + .NET), com playtest aberto.
-- 🔍 Buscando **primeira oportunidade profissional** como Front-End Dev.
+- 🔍 Buscando oportunidade como **QA / Analista de Testes** ou **Desenvolvedor Front-End**.
 
 ---
 
@@ -45,7 +53,7 @@
 💼 **[LinkedIn](https://www.linkedin.com/in/lucas-veloz0)**  
 📧 **lucas.geliet@gmail.com**  
 
-> *"Disponível para freelances, colaborações e oportunidades júnior/estágio."*  
+> *"Disponível para freelances, colaborações e oportunidades júnior/estágio em QA e desenvolvimento."*  
 
 ---
 

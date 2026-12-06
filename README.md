@@ -29,7 +29,6 @@ QA com foco em automação de testes, qualidade de software, JavaScript/React e 
 | Projeto | Descrição | Tecnologias | Status |
 |---------|-----------|-------------|--------|
 | **[Akalantos of Grimwell](https://project-games505.github.io/)** | MMORPG 3D isométrico para PC e Android, com servidor autoritativo. Desenvolvido em dupla, de ponta a ponta: cliente e servidor de jogo (combate, quests, chat e sistemas sociais, economia, progressão, UI), backend de contas, site, painel de gestão e infraestrutura. | Unity 6, C#, FishNet, ASP.NET (.NET 10), PostgreSQL, React | Em playtest |
-| **[Commit.dev.br](https://commit.dev.br)** | Portfólio profissional com projetos | Next.js, Tailwind | Online (Vercel) |
 | **[Cardápio Digital](https://github.com/LucasVeloz0/food-nextjs)** | Cardápio digital com autenticação via Google e MongoDB | Next.js, React, MongoDB, NextAuth, Bcrypt | Em desenvolvimento |
 
 ---

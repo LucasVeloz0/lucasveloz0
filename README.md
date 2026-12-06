@@ -11,10 +11,14 @@
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 - **Front-End**: HTML5, CSS3, Tailwind, Responsive Design  
 - **Frameworks**: React, Next.js  
 - **Ferramentas**: Git, GitHub, Vercel  
+- **Games & Back-End**: Unity 6, C#, .NET, PostgreSQL, multiplayer com servidor autoritativo  
 - **Estudando**: TypeScript, Node.js  
 
 ---
@@ -24,12 +28,14 @@
 | Projeto | Descrição | Tecnologias | Deploy |
 |---------|-----------|-------------|--------|
 | **[Commit.dev.br](https://commit.dev.br)** | Portfólio profissional com projetos | Next.js, Tailwind | Vercel |
+| **[MMORPG 3D](https://project-games505.github.io/)** | RPG online de ação em visão isométrica para PC e Android: servidor autoritativo, mundo aberto em biomas, cinco classes, dois reinos rivais, economia por cidade, painel de administração e backend de contas. Faço QA, balanceamento e UI/UX em equipe | Unity 6, C#, FishNet, ASP.NET (.NET 10), PostgreSQL, React | Em playtest ([site](https://project-games505.github.io/)) |
 | **[Cardápio Digital](https://github.com/LucasVeloz0/food-nextjs)** | Sistema de cardápio digital com autenticação via Google e MongoDB | Next.js, React, MongoDB, NextAuth, Bcrypt | Em desenvolvimento |
 
 ---
 
 ## 📌 **Objetivos Atuais**
 
+- 🎮 Desenvolvendo um **MMORPG 3D** em equipe (Unity + .NET), com playtest aberto.
 - 🔍 Buscando **primeira oportunidade profissional** como Front-End Dev.
 
 ---

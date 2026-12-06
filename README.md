@@ -1,6 +1,6 @@
-# 👋 Lucas Velozo | QA com automação assistida por IA
+# 👋 Lucas Velozo | QA & Automação de Testes
 
-**QA com automação assistida por IA, com foco em qualidade de software, JavaScript/React e desenvolvimento de jogos.**  
+**QA com foco em automação de testes, qualidade de software, JavaScript/React e desenvolvimento de jogos.**  
 *"Transformando linhas de código em soluções eficientes."*
 
 ---
@@ -29,7 +29,7 @@
 - **Frameworks**: React, Next.js  
 - **Ferramentas**: Git, GitHub, Vercel  
 - **Games & Back-End**: Unity 6, C#, .NET, PostgreSQL, multiplayer com servidor autoritativo  
-- **Automação de testes**: Playwright (web), Maestro (mobile), Postman (API), com apoio de IA  
+- **Automação de testes**: Playwright (web), Maestro (mobile), Postman (API)  
 - **Qualidade**: testes manuais e exploratórios, planejamento de testes, relato de bugs, playtest  
 - **Estudando**: TypeScript, Node.js  
 
@@ -48,7 +48,7 @@
 ## 📌 **Objetivos Atuais**
 
 - 🎮 Desenvolvendo o **Akalantos of Grimwell**, um MMORPG 3D, em equipe (Unity + .NET), com playtest aberto.
-- 🧪 Atuando em **QA**, estruturando a área de qualidade e automatizando testes com apoio de IA.
+- 🧪 Atuando em **QA**, estruturando a área de qualidade e automatizando testes.
 - 📚 Concluindo ADS e estudando TypeScript e Node.js.
 
 ---
@@ -58,7 +58,7 @@
 💼 **[LinkedIn](https://www.linkedin.com/in/lucas-veloz0)**  
 📧 **lucas.geliet@gmail.com**  
 
-> *"Aberto a trocar ideia sobre QA, automação de testes com IA e desenvolvimento de jogos."*  
+> *"Aberto a trocar ideia sobre QA, automação de testes e desenvolvimento de jogos."*  
 
 ---
 
